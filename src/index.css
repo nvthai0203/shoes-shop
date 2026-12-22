@@ -1,0 +1,22 @@
+.product-item {
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.product-item:hover {
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.product-item img {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+/* Màn hình md trở lên: menu đứng yên bên trái và nằm giữa theo chiều dọc */
+@media (min-width: 768px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
