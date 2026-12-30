@@ -15,7 +15,7 @@ export default class ProductItem extends Component {
         />
         <div className="card-body d-flex flex-column align-items-start">
           <h2 className="card-title h6">{item.name}</h2>
-          <p className="card-text mb-2">{item.price} $</p>
+          <p className="card-text mb-2">${item.price}</p>
           <button
             type="button"
             className="btn btn-dark btn-sm mt-auto stretched-link"

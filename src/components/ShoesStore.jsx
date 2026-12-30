@@ -1,17 +1,7 @@
 import { Component } from 'react';
-import dataJson from '../../data.json';
+import products from '../../data.json';
 import ProductList from './ProductList.jsx';
 import Modal from './Modal.jsx';
-
-// Host ảnh gốc trong data.json (svcy3.myclass.vn) không còn hoạt động,
-// nên đổi sang host mới có cùng tên file ảnh.
-const products = dataJson.map((product) => ({
-  ...product,
-  image: product.image.replace(
-    'http://svcy3.myclass.vn',
-    'https://shop.cyberlearn.vn',
-  ),
-}));
 
 export default class ShoesStore extends Component {
   state = {

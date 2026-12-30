@@ -33,7 +33,7 @@ export default class Modal extends Component {
                   <img src={image} className="product-image w-100" alt={name} />
                 </div>
                 <div className="col-md-7">
-                  <p className="fs-3 fw-bold mb-2">{price} $</p>
+                  <p className="fs-3 fw-bold mb-2">${price}</p>
                   <table className="table mb-0">
                     <tbody>
                       <tr>
