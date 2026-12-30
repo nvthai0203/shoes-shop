@@ -18,4 +18,4 @@ ShoesStore            state.productDetail, setStateModal
 └── Modal             props: content
 ```
 
-Dữ liệu sản phẩm lấy từ `data.json`.
+Dữ liệu sản phẩm lấy từ `data.json`, ảnh nằm trong `public/images`.

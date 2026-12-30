@@ -30,26 +30,25 @@ export default class Modal extends Component {
             <div className="modal-body">
               <div className="row align-items-center">
                 <div className="col-md-5">
-                  <img src={image} className="img-fluid" alt={name} />
+                  <img src={image} className="product-image w-100" alt={name} />
                 </div>
                 <div className="col-md-7">
+                  <p className="fs-3 fw-bold mb-2">${price}</p>
                   <table className="table mb-0">
                     <tbody>
                       <tr>
-                        <th scope="row">Giá</th>
-                        <td>{price} $</td>
-                      </tr>
-                      <tr>
-                        <th scope="row">Số lượng</th>
-                        <td>{quantity}</td>
+                        <th scope="row" className="text-nowrap">
+                          Mô tả ngắn
+                        </th>
+                        <td>{shortDescription}</td>
                       </tr>
                       <tr>
                         <th scope="row">Mô tả</th>
                         <td>{description}</td>
                       </tr>
                       <tr>
-                        <th scope="row">Mô tả ngắn</th>
-                        <td>{shortDescription}</td>
+                        <th scope="row">Số lượng</th>
+                        <td>{quantity}</td>
                       </tr>
                     </tbody>
                   </table>
@@ -60,7 +59,7 @@ export default class Modal extends Component {
             <div className="modal-footer">
               <button
                 type="button"
-                className="btn btn-secondary"
+                className="btn btn-dark"
                 data-bs-dismiss="modal"
               >
                 Đóng
