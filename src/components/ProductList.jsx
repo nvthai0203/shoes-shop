@@ -6,9 +6,9 @@ export default class ProductList extends Component {
     const { productsData, setStateModal } = this.props;
 
     return (
-      <div className="row g-4">
+      <div className="row g-2 g-sm-4">
         {productsData.map((product) => (
-          <div className="col-sm-6 col-lg-4" key={product.id}>
+          <div className="col-6 col-md-4 col-xl-3" key={product.id}>
             <ProductItem item={product} setStateModal={setStateModal} />
           </div>
         ))}

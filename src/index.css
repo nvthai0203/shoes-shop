@@ -1,3 +1,13 @@
+/* Bỏ bo góc của Bootstrap ở một chỗ để thẻ, nút và modal cùng một kiểu */
+:root {
+  --bs-border-radius: 0;
+  --bs-border-radius-sm: 0;
+  --bs-border-radius-lg: 0;
+
+  /* Chừa chỗ cho navbar dính trên cùng khi trình duyệt cuộn tới phần tử được focus */
+  scroll-padding-top: 5rem;
+}
+
 .product-item {
   transition: box-shadow 0.2s;
 }
@@ -6,16 +16,8 @@
   box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.15);
 }
 
-.product-item img {
-  aspect-ratio: 1;
-  object-fit: contain;
-}
-
-/* Màn hình md trở lên: menu đứng yên bên trái và nằm giữa theo chiều dọc */
-@media (min-width: 768px) {
-  .sidebar {
-    position: sticky;
-    top: 0;
-    height: 100vh;
-  }
+/* Ảnh gốc vuông và thừa nhiều khoảng trắng trên dưới nên cắt bớt còn 4:3 */
+.product-image {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }

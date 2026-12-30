@@ -24,27 +24,30 @@ export default class ShoesStore extends Component {
 
   render() {
     return (
-      <div className="container-fluid">
-        <div className="row">
-          <aside className="sidebar col-md-3 col-lg-2 d-flex flex-column justify-content-center border-end py-3">
-            <nav className="nav nav-pills flex-md-column">
+      <>
+        <header className="navbar navbar-expand bg-white border-bottom sticky-top">
+          <div className="container-xl">
+            <a className="navbar-brand fw-semibold" href="#">
+              Shoes shop
+            </a>
+            <nav className="navbar-nav">
               <a className="nav-link active" aria-current="page" href="#">
                 Cửa hàng
               </a>
             </nav>
-          </aside>
+          </div>
+        </header>
 
-          <main className="col-md-9 col-lg-10 py-4 px-md-5">
-            <h1 className="h3 fw-light text-center mb-4">Shoes shop</h1>
-            <ProductList
-              productsData={products}
-              setStateModal={this.setStateModal}
-            />
-          </main>
-        </div>
+        <main className="container-xl py-4">
+          <h1 className="h3 mb-4">Sản phẩm</h1>
+          <ProductList
+            productsData={products}
+            setStateModal={this.setStateModal}
+          />
+        </main>
 
         <Modal content={this.state.productDetail} />
-      </div>
+      </>
     );
   }
 }
