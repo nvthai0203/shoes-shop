@@ -1,5 +1,4 @@
 .product-item {
-  cursor: pointer;
   transition: box-shadow 0.2s;
 }
 
